@@ -52,4 +52,4 @@ The main goal of this project is to practice data analysis and visualization tec
 
 ---
 
-**Made with ❤️ by Reyhaneh Mahmoudabadi**
+**Made with ❤️ by [ReyhanehMahmoudabadi](https://github.com/ReyhanehMahmoudabadi)**
